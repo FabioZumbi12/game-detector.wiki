@@ -1,4 +1,4 @@
-[English](/wiki) | [Português (BR)](README.pt-BR.md) 
+[English](wiki) | [Português (BR)](README.pt-BR.md) 
 
 # 🎮 OBS GameDetector  
 Plugin para detectar jogos instalados e integrar com Twitch · Suporte para OBS Studio
