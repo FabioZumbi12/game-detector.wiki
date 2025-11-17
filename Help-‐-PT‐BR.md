@@ -104,22 +104,6 @@ Você pode executar a busca novamente a qualquer momento:
 📌 Clique no botão **Re-scan** dentro da janela do plugin.
 
 ---
-
-## 🖼️ Screenshots (placeholders)
-
-> Substitua as imagens abaixo com capturas reais.
-
-### Tela principal:
-![main-ui](./screenshots/main.png)
-
-### Detecção de jogos:
-![games-list](./screenshots/games.png)
-
-### Configuração:
-![settings](./screenshots/settings.png)
-
----
-
 ## 🧩 Compatibilidade
 
 | Recurso                   | Suporte |
