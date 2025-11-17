@@ -1,11 +1,11 @@
 [English](Help-‐-EN‐US) | [Português (BR)](Help-‐-PT‐BR)
 
-# 🎮 OBS GameDetector  
+# 🎮 GameDetector OBS Plugin
 Plugin to detect installed games and integrate with Twitch · OBS Studio Support
 
 ---
 
-## 📘 About OBS GameDetector
+## 📘 About Game Detector
 
 OBS GameDetector is a plugin for OBS Studio that automatically identifies games installed on your PC (Steam and Epic Games), allowing:
 
@@ -24,15 +24,15 @@ The focus is speed, accurate detection, and zero performance impact.
 After downloading the installer or ZIP file:
 
 ### **Installer Setup (recommended)**
-1. Download **OBSGameDetector-Setup.exe** from the [Releases](../releases) page.
+1. Download **GameDetector-Setup.exe** from the [Releases](../releases) page.
 2. Run the installer.
-3. Open OBS and confirm the plugin appears under **Tools → OBS GameDetector**.
+3. Open OBS and confirm the plugin appears under **Tools → Settings for Game Detector**.
 
 ### **Manual ZIP Installation**
 1. Extract the ZIP.
 2. Copy:
-   - `obs-plugins/64bit/obs-game-detector.dll` → into the OBS plugins folder  
-   - `data/obs-plugins/obs-game-detector/` → into the OBS data folder  
+   - `obs-plugins/64bit/game-detector.dll` → into the OBS plugins folder  
+   - `data/obs-plugins/game-detector/` → into the OBS data folder  
 3. Restart OBS.
 
 ---
@@ -47,7 +47,7 @@ The plugin requires two mandatory fields for Twitch integration:
 ### How to fill them:
 
 1. Open OBS.
-2. Go to **Tools → OBS GameDetector**.
+2. Go to **Tools → Settings for Game Detector**.
 3. Inside the settings panel, click the **Generate Token** button.
 4. You will be redirected to:
 
@@ -104,22 +104,6 @@ You can run the scan again at any time:
 📌 Click the **Re-scan** button inside the plugin window.
 
 ---
-
-## 🖼️ Screenshots (placeholders)
-
-> Replace the images below with real screenshots.
-
-### Main window:
-![main-ui](./screenshots/main.png)
-
-### Game detection:
-![games-list](./screenshots/games.png)
-
-### Settings:
-![settings](./screenshots/settings.png)
-
----
-
 ## 🧩 Compatibility
 
 | Feature                | Support |
