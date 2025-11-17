@@ -1,11 +1,11 @@
 [English](Help-‐-EN‐US) | [Português (BR)](Help-‐-PT‐BR) 
 
-# 🎮 OBS GameDetector  
+# 🎮 GameDetector OBS Plugin
 Plugin para detectar jogos instalados e integrar com Twitch · Suporte para OBS Studio
 
 ---
 
-## 📘 Sobre o OBS GameDetector
+## 📘 Sobre o Game Detector
 
 OBS GameDetector é um plugin para OBS Studio que identifica automaticamente jogos instalados no seu PC (Steam e Epic Games), permitindo:
 
@@ -24,15 +24,15 @@ O foco é velocidade, detecção precisa e zero impacto no desempenho.
 Após baixar o instalador ou o arquivo ZIP:
 
 ### **Instalação pelo instalador (recomendado)**
-1. Baixe o arquivo **OBSGameDetector-Setup.exe** da página de [Releases](../releases).
+1. Baixe o arquivo **GameDetector-Setup.exe** da página de [Releases](../releases).
 2. Execute o instalador.
-3. Abra o OBS e confirme que o plugin aparece no menu **Ferramentas → OBS GameDetector**.
+3. Abra o OBS e confirme que o plugin aparece no menu **Ferramentas → Configurações do Game Detector**.
 
 ### **Instalação manual pelo ZIP**
 1. Extraia o ZIP.
 2. Copie:
-   - `obs-plugins/64bit/obs-game-detector.dll` → para a pasta de plugins do OBS  
-   - `data/obs-plugins/obs-game-detector/` → para a pasta de dados do OBS  
+   - `obs-plugins/64bit/game-detector.dll` → para a pasta de plugins do OBS  
+   - `data/obs-plugins/game-detector/` → para a pasta de dados do OBS  
 3. Reinicie o OBS.
 
 ---
