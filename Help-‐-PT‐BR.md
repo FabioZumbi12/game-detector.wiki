@@ -47,7 +47,7 @@ O plugin possui dois campos obrigatórios para integração com a Twitch:
 ### Como preencher:
 
 1. Abra o OBS.
-2. Vá em **Ferramentas → OBS GameDetector**.
+2. Vá em **Ferramentas → Configurações do Game Detector**.
 3. No painel de configurações, clique no botão **Gerar Token**.
 4. Você será enviado para:
 
