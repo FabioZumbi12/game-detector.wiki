@@ -10,7 +10,7 @@ Plugin to detect installed games and integrate with Twitch · OBS Studio Support
 OBS GameDetector is a plugin for OBS Studio that automatically identifies games installed on your PC (Steam and Epic Games), allowing:
 
 - Automatic game selection  
-- Twitch integration (Client ID + Access Token)  
+- Twitch integration
 - Editing and correction of detected game names and executables  
 - Automatic metadata creation  
 - User-friendly interface inside OBS  
