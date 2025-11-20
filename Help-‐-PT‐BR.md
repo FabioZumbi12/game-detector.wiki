@@ -10,7 +10,7 @@ Plugin para detectar jogos instalados e integrar com Twitch · Suporte para OBS 
 OBS GameDetector é um plugin para OBS Studio que identifica automaticamente jogos instalados no seu PC (Steam e Epic Games), permitindo:
 
 - Seleção automática de jogo
-- Integração com Twitch (Client ID + Access Token)
+- Integração com Twitch
 - Correção e edição de nomes e executáveis detectados
 - Criação automática de metadados
 - Interface amigável dentro do OBS
@@ -39,32 +39,15 @@ Após baixar o instalador ou o arquivo ZIP:
 
 ## 🔧 Configuração do Twitch
 
-O plugin possui dois campos obrigatórios para integração com a Twitch:
+O plugin precisa de permissões para enviar mensagens no chat e editar categoria da Twitch.
 
-- **Client ID**
-- **Access Token**
-
-### Como preencher:
+### Como liberar as permissões:
 
 1. Abra o OBS.
 2. Vá em **Ferramentas → Configurações do Game Detector**.
-3. No painel de configurações, clique no botão **Gerar Token**.
-4. Você será enviado para:
-
-   👉 https://twitchtokengenerator.com
-
-5. No site, gere o token normalmente.
-6. Copie **exatamente estes dois campos**:
-   - **ACCESS TOKEN**
-   - **CLIENT ID**
-7. Cole-os nos campos dentro do plugin:
-   - **Client ID**
-   - **Access Token**
-8. Clique em **Salvar**.
-
-⚠️ Nenhuma senha da Twitch é solicitada ou utilizada.  
-⚠️ Somente os dois campos acima são necessários.
-
+3. No painel de configurações, clique no botão **Conectar**.
+4. Você será enviado para a pagina de permissão da Twitch.
+8. Clique em **Permitir**.
 ---
 
 ## 🎮 Tabela de Jogos Detectados
