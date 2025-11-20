@@ -39,32 +39,15 @@ After downloading the installer or ZIP file:
 
 ## 🔧 Twitch Configuration
 
-The plugin requires two mandatory fields for Twitch integration:
+The plugin requires permission to change Twitch category and Send chat messages.
 
-- **Client ID**
-- **Access Token**
-
-### How to fill them:
+### How to give the permissions:
 
 1. Open OBS.
 2. Go to **Tools → Settings for Game Detector**.
-3. Inside the settings panel, click the **Generate Token** button.
-4. You will be redirected to:
-
-   👉 https://twitchtokengenerator.com
-
-5. On the website, generate your token normally.
-6. Copy **exactly these two fields**:
-   - **ACCESS TOKEN**
-   - **CLIENT ID**
-7. Paste them inside the plugin fields:
-   - **Client ID**
-   - **Access Token**
-8. Click **Save**.
-
-⚠️ No Twitch password is requested or used.  
-⚠️ Only the two fields above are required.
-
+3. Inside the settings panel, click the **Connect** button.
+4. You will be redirected to Twitch permissions page.
+5. Check the permissions and accept.
 ---
 
 ## 🎮 Detected Games Table
