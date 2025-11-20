@@ -4,9 +4,8 @@
 
 ## Screenshots:
 
-Configuration window:  
-<img width="601" height="659" alt="image" src="https://github.com/user-attachments/assets/0dec2a10-7896-4f80-9c05-b2a4671690f2" />
-
 OBS Dock:  
-<img width="337" height="252" alt="image" src="https://github.com/user-attachments/assets/5c6e6897-a242-42c5-a305-bf1de7ed64a4" />
+<img width="339" height="189" alt="image" src="https://github.com/user-attachments/assets/ee6b6532-4fc5-418a-8c0e-f9cd2618d557" />
 
+Configuration window:  
+<img width="604" height="638" alt="image" src="https://github.com/user-attachments/assets/b0a17352-0788-4074-aebf-5eebf6e3286c" />
