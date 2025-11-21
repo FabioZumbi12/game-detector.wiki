@@ -95,6 +95,7 @@ Você pode executar a busca novamente a qualquer momento:
 | Windows                  | ✔️ 10/11 64-bit |
 | Steam Games              | ✔️ |
 | Epic Games               | ✔️ |
+| GOG Games             | ✔️ |
 | Outros launchers         | ❌ (planejado para futuro) |
 
 ---
