@@ -95,6 +95,7 @@ You can run the scan again at any time:
 | Windows                | ✔️ 10/11 64-bit |
 | Steam Games            | ✔️ |
 | Epic Games             | ✔️ |
+| GOG Games             | ✔️ |
 | Other launchers        | ❌ (planned for future) |
 
 ---
