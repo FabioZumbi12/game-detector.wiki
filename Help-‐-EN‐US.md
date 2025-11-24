@@ -96,7 +96,7 @@ You can run the scan again at any time:
 | Steam Games            | ✔️ |
 | Epic Games             | ✔️ |
 | GOG Games             | ✔️ |
-| Other launchers        | ❌ (planned for future) |
+| Ubisoft Connect        | ✔️ |
 
 ---
 
