@@ -96,7 +96,7 @@ Você pode executar a busca novamente a qualquer momento:
 | Steam Games              | ✔️ |
 | Epic Games               | ✔️ |
 | GOG Games             | ✔️ |
-| Outros launchers         | ❌ (planejado para futuro) |
+| Ubisoft Connect         | ✔️ |
 
 ---
 
