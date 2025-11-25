@@ -5,10 +5,10 @@
 ## Screenshots:
 
 OBS Dock:  
-<img width="303" height="179" alt="image" src="https://github.com/user-attachments/assets/e157df9d-c1f5-490b-86a9-288a7249b14d" />
+<img width="296" height="172" alt="image" src="https://github.com/user-attachments/assets/04c92019-1427-4471-9dae-7c09c1792b44" />
 
 Configuration window:  
-<img width="801" height="660" alt="image" src="https://github.com/user-attachments/assets/55624e77-038e-43cc-a6a5-28e4ab4ee703" />
+<img width="802" height="660" alt="image" src="https://github.com/user-attachments/assets/3862a5fd-6f41-4fb5-99b9-f3fdeb3e74dc" />
 
 Game Table Windows:
-<img width="800" height="632" alt="image" src="https://github.com/user-attachments/assets/ed3e4b8d-b575-404a-aa5e-9c233b7146ef" />
+<img width="801" height="633" alt="image" src="https://github.com/user-attachments/assets/808a910b-8076-4539-89b8-a47a93a2f6cc" />
