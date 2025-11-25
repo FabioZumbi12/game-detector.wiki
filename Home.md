@@ -5,7 +5,7 @@
 ## Screenshots:
 
 OBS Dock:  
-<img width="296" height="172" alt="image" src="https://github.com/user-attachments/assets/04c92019-1427-4471-9dae-7c09c1792b44" />
+<img width="293" height="166" alt="image" src="https://github.com/user-attachments/assets/7ec20713-d08f-4751-aa90-359c1cdefd64" />
 
 Configuration window:  
 <img width="802" height="660" alt="image" src="https://github.com/user-attachments/assets/3862a5fd-6f41-4fb5-99b9-f3fdeb3e74dc" />
