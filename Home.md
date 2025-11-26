@@ -11,4 +11,5 @@ Configuration window:
 <img width="802" height="660" alt="image" src="https://github.com/user-attachments/assets/3862a5fd-6f41-4fb5-99b9-f3fdeb3e74dc" />
 
 Game Table Windows:
-<img width="801" height="633" alt="image" src="https://github.com/user-attachments/assets/808a910b-8076-4539-89b8-a47a93a2f6cc" />
+<img width="796" height="627" alt="image" src="https://github.com/user-attachments/assets/3974bdb5-9e85-4956-9849-9bd80a0de13b" />
+
