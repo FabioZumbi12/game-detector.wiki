@@ -1,4 +1,4 @@
-### [Game Detector OBS Plugin](https://github.com/FabioZumbi12/GameDetector) Help Pages:
+### [Game Detector OBS Plugin](https://github.com/FabioZumbi12/game-detector) Help Pages:
 
 [English](Help-‐-EN‐US) | [Português (BR)](Help-‐-PT‐BR) 
 
